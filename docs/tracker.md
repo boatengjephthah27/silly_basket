@@ -1,0 +1,4 @@
+# mental model
+
+- state
+- props

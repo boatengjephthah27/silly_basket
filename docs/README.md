@@ -13,9 +13,9 @@
   tsconfig.node.json
   vite.config.ts
 
+## Components
 
-## Components 
-- Navbar 
+- Navbar
 - Footer
 - Sidebar
 - PageContainer/Wrapper
@@ -37,13 +37,15 @@
   - Button
   - Select
   - Checkbox
-  - Login 
+  - Login
   - Sign up too
-  (a whole component form)
-
+    (a whole component form)
 
 - User Experience
   - Loaders
   - ErrorMessage
   - Toast/Notifications
   - Modal
+
+# NB: Go over how to use fonts in the project
+# 

@@ -45,3 +45,22 @@ layout - to define wrappers
 - Cart
 - Login/signup
 - About us
+
+
+
+# APP LAYOUT
+- unauthenticated pages (unauthenticated layout)
+- authenticated pages
+
+
+- authenticated layout
+- unauthenticated layout
+
+layout (mother)
+children compoents.
+
+
+
+
+
+
